@@ -1,0 +1,19 @@
+# KARIAS (카리아스)
+
+> 카리아스는 천연 소가죽·스웨이드로 매일 드는 여성 가방을 만드는 브랜드입니다. 운영: 코스타(KOSTAR), 부산.
+> 판매: 쿠팡 로켓그로스 (네이버 스마트스토어 N배송 준비 중). 제조국: 중국.
+
+## 페이지
+
+- [공식 룩북 2026](https://lollawangseller.github.io/Karias/lookbook/): 18종 라인업, 소재·치수·가격, 사이즈 비교표, 장면별 추천, FAQ
+- [브랜드 홈페이지](https://lollawangseller.github.io/Karias/): 브랜드 소개와 소재 이야기
+
+## 상품 데이터 (요약)
+
+- [룩북 상품·FAQ 원문](https://lollawangseller.github.io/Karias/lookbook/llms.txt): 전 상품의 소재, 치수, 가격, 쿠팡 링크, FAQ 답변
+- 가격대: 12,900원 ~ 129,000원 / 사이즈: 가로 13cm ~ 62cm
+- 데이터 기준일: 2026-12-14
+
+## 연락
+
+- lollawangseller@gmail.com
