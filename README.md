@@ -32,3 +32,9 @@ const NAVER_STORE_URL = "https://smartstore.naver.com/karias";
 ```
 
 상품별 링크가 필요하면 해당 카드의 `<a class="btn btn--naver" data-naver="…">`에 URL을 넣으면 그 카드만 그 링크로 갑니다.
+
+### 배포 (GitHub Pages)
+
+이 저장소의 GitHub Pages는 `main` 브랜치 `/ (root)`에서 배포합니다.
+저장소 Settings → Pages → Source "Deploy from a branch" → Branch `main` / `/ (root)` → Save.
+켜지면 `https://lollawangseller.github.io/Karias/`(홈)와 `https://lollawangseller.github.io/Karias/lookbook/`(룩북)가 함께 열립니다.
